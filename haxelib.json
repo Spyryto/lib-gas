@@ -1,0 +1,17 @@
+{
+  "name": "gas-externs",
+  "version": "0.1.0",
+  "license": "MIT",
+  "tags": [
+    "extern",
+    "google",
+    "apps-script",
+    "gas"
+  ],
+  "classPath": "src",
+  "releasenote": "Initial curated externs for common GAS services.",
+  "contributors": [
+    "you"
+  ],
+  "description": "Haxe externs for Google Apps Script core services (Spreadsheet, Drive, Document, Gmail, Calendar, UrlFetch, Html, ScriptApp, etc.)."
+}

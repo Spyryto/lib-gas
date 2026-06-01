@@ -1,0 +1,6 @@
+-cp src
+-cp examples
+-D js-es=5
+-D js-classic
+-js dist/global.js
+-main Main
